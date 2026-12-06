@@ -153,6 +153,20 @@ figure {
   margin: 0;
 }
 
+/* Social Proof Section Styles */
+
+/* Social Proof Ratings Styles */
+.social-proof-ratings .stars {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+/* Social Proof Testimonials Styles */
+.social-proof-testimonials .testimonial {
+  /* Add your testimonial styles here */
+}
+
 /* ==========================================================================
    Helper classes
    ========================================================================== */
@@ -235,6 +249,10 @@ figure {
    These examples override the primary ('mobile first') styles.
    Modify as content requires.
    ========================================================================== */
+
+/*-----TABLET-----*/
+
+/*-----MONITOR-----*/
 
 @media only screen and (min-width: 35em) {
   /* Style adjustments for viewports that meet the condition */
