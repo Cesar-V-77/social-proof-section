@@ -100,7 +100,7 @@ textarea {
 } */
 
 html {
-  font-size: 1rem;
+  font-size: 15px;
 }
 
 body {
@@ -125,12 +125,12 @@ h2 {
 }
 
 h1 {
-  font-size: 3.125rem;
+  font-size: 2.75em;
 }
 
 h2,
 h3 {
-  font-size: 1.375rem;
+  font-size: 1em;
 }
 
 h3 {
@@ -140,7 +140,7 @@ h3 {
 p {
   margin: 0;
   font-size: 1em;
-  line-height: 1.125rem;
+  line-height: 1.5rem;
 }
 
 img {
@@ -154,14 +154,56 @@ figure {
 }
 
 /* Social Proof Section Styles */
+.social-proof {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: 6rem;
+  width: 100%;
+}
 
+.social-proof h1 {
+  line-height: 2.5rem;
+  margin-bottom: 1rem;
+  padding: 0;
+}
+
+.social-proof p {
+  width: 80%;
+}
 /* Social Proof Ratings Styles */
+.social-proof-ratings {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+.social-proof-ratings .ratings {
+  background-color: hsl(300, 24%, 96%);
+  /* color: hsl(0, 0%, 100%); */
+  border-radius: 0.5rem;
+  width: 80%;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
 .social-proof-ratings .stars {
   display: flex;
   justify-content: center;
-  gap: 0.5rem;
+  gap: 0.5em;
+  margin-top: 1.3rem;
+  margin-bottom: 1.1rem;
 }
 
+.ratings h2 {
+  margin-top: 1.3rem;
+  margin-bottom: 1.1rem;
+}
 /* Social Proof Testimonials Styles */
 .social-proof-testimonials .testimonial {
   /* Add your testimonial styles here */
