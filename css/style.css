@@ -11,9 +11,9 @@
    Base styles: opinionated defaults
    ========================================================================== */
 
-* {
+/* * {
   outline: 2px dotted red;
-}
+} */
 
 html {
   color: #222;
@@ -164,14 +164,28 @@ figure {
   width: 100%;
 }
 
-.social-proof h1 {
+.social-proof-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  width: 90%;
+} 
+
+.social-proof-text h1 {
   line-height: 2.5rem;
   margin-bottom: 1rem;
   padding: 0;
+  width: 85%;
 }
 
-.social-proof p {
-  width: 80%;
+.social-proof-text p {
+  width: 100%;
+  font-size: 1.13em;
+  color: hsl(303, 10%, 53%);
 }
 /* Social Proof Ratings Styles */
 .social-proof-ratings {
@@ -181,15 +195,15 @@ figure {
   align-items: center;
   text-align: center;
   margin-top: 1rem;
-  margin-bottom: 1rem;
+  margin-bottom: 3rem;
 }
 .social-proof-ratings .ratings {
   background-color: hsl(300, 24%, 96%);
   /* color: hsl(0, 0%, 100%); */
   border-radius: 0.5rem;
-  width: 80%;
+  width: 90%;
   margin-top: 1rem;
-  margin-bottom: 1rem;
+  margin-bottom: 0;
 }
 
 .social-proof-ratings .stars {
@@ -203,6 +217,7 @@ figure {
 .ratings h2 {
   margin-top: 1.3rem;
   margin-bottom: 1.1rem;
+  font-size: 1.13em;
 }
 /* Social Proof Testimonials Styles */
 .social-proof-testimonials {
