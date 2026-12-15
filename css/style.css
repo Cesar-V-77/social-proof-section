@@ -11,9 +11,9 @@
    Base styles: opinionated defaults
    ========================================================================== */
 
-/* * {
+* {
   outline: 2px dotted red;
-} */
+}
 
 html {
   color: #222;
@@ -173,7 +173,7 @@ figure {
   margin-top: 1rem;
   margin-bottom: 1rem;
   width: 90%;
-} 
+}
 
 .social-proof-text h1 {
   line-height: 2.5rem;
@@ -199,7 +199,9 @@ figure {
   margin-bottom: 3rem;
 }
 
-.social-proof-ratings .ratings {
+.social-proof-ratings .ratings-one,
+.social-proof-ratings .ratings-two,
+.social-proof-ratings .ratings-three {
   background-color: hsl(300, 24%, 96%);
   /* color: hsl(0, 0%, 100%); */
   border-radius: 0.5rem;
@@ -208,7 +210,9 @@ figure {
   margin-bottom: 0;
 }
 
-.social-proof-ratings .stars {
+.social-proof-ratings .stars-one,
+.social-proof-ratings .stars-two,
+.social-proof-ratings .stars-three {
   display: flex;
   justify-content: center;
   gap: 0.5em;
@@ -216,7 +220,9 @@ figure {
   margin-bottom: 1.1rem;
 }
 
-.ratings h2 {
+.social-proof-ratings .ratings-one h2,
+.social-proof-ratings .ratings-two h2,
+.social-proof-ratings .ratings-three h2 {
   margin-top: 1.3rem;
   margin-bottom: 1.1rem;
   font-size: 1.13em;
@@ -277,7 +283,7 @@ figure {
 }
 
 .social-proof-testimonials .testimonial-text h3 {
-  margin-top: 0
+  margin-top: 0;
   color: hsl(300, 24%, 96%);
 }
 
@@ -295,7 +301,7 @@ figure {
   margin-top: 1rem;
   margin-bottom: 1rem;
   width: 100%;
-} 
+}
 
 .testimonial-description p {
   margin-top: 0.2rem;
@@ -317,7 +323,7 @@ figure {
 }
 
 .attribution p {
-  font-size: 0.90em;
+  font-size: 0.9em;
   color: hsl(303, 10%, 53%);
 }
 
@@ -406,7 +412,114 @@ figure {
 
 /*-----TABLET-----*/
 
-/*-----MONITOR-----*/
+/*-----DESKTOP-----*/
+
+@media only screen and (min-width: 1200px) {
+  /* General styles for desktop */
+  .content-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-flow: row wrap;
+  }
+  /***Social Proof Section Styles***/
+
+  .social-proof {
+    flex-flow: row wrap;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+    width: 50%;
+    margin-top: 1rem;
+  }
+
+  .social-proof-text {
+    flex-flow: row wrap;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+    width: 100%;
+  }
+  .social-proof-text h1 {
+    width: 50%;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+  .social-proof-text p {
+    width: 75%;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+  /***Social Proof Ratings Styles***/
+  .social-proof-ratings {
+    flex-flow: column wrap;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+    width: 50%;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  .social-proof-ratings .ratings-one,
+  .social-proof-ratings .ratings-two,
+  .social-proof-ratings .ratings-three {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: left;
+    /* gap: 3rem; */
+    /* width: 80%; */
+  }
+
+  .social-proof-ratings .ratings-two {
+    align-self: center;
+  }
+
+  .social-proof-ratings .ratings-three {
+    align-self: flex-end;
+  }
+
+  .social-proof-ratings .stars-one,
+  .social-proof-ratings .stars-two,
+  .social-proof-ratings .stars-three {
+    margin-left: 2rem;
+    margin-right: 2rem;
+  }
+
+  .ratings-two .stars-two {
+    padding-left: 2rem;
+  }
+
+  .ratings-three .stars-three {
+    padding-left: 4rem;
+  }
+
+  /***Social Proof Testimonials Styles***/
+  .social-proof-testimonials {
+    flex-flow: row wrap;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+    width: 100%;
+  }
+  .social-proof-testimonials .testimonial {
+    flex-flow: row wrap;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+    width: 45%;
+  }
+  .testimonial-image {
+    width: 30%;
+  }
+  .testimonial-text {
+    width: 70%;
+  }
+}
 
 @media only screen and (min-width: 35em) {
   /* Style adjustments for viewports that meet the condition */
