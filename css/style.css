@@ -239,7 +239,9 @@ figure {
   margin-bottom: 3rem;
 }
 
-.social-proof-testimonials .testimonial {
+.social-proof-testimonials .testimonial-one,
+.social-proof-testimonials .testimonial-two,
+.social-proof-testimonials .testimonial-three {
   display: flex;
   flex-flow: row wrap;
   justify-content: flex-start;
@@ -447,7 +449,7 @@ figure {
   }
   .social-proof-text p {
     width: 75%;
-    margin-top: 1rem;
+    margin-top: 2rem;
     margin-bottom: 1rem;
   }
   /***Social Proof Ratings Styles***/
@@ -471,8 +473,6 @@ figure {
     justify-content: flex-start;
     align-items: center;
     text-align: left;
-    /* gap: 3rem; */
-    /* width: 80%; */
   }
 
   .social-proof-ratings .ratings-two {
@@ -501,23 +501,43 @@ figure {
   /***Social Proof Testimonials Styles***/
   .social-proof-testimonials {
     flex-flow: row wrap;
-    justify-content: flex-start;
+    justify-content: space-between;
     align-items: flex-start;
     text-align: left;
     width: 100%;
   }
-  .social-proof-testimonials .testimonial {
+  .social-proof-testimonials .testimonial-one,
+  .social-proof-testimonials .testimonial-two,
+  .social-proof-testimonials .testimonial-three {
     flex-flow: row wrap;
     justify-content: flex-start;
     align-items: flex-start;
     text-align: left;
-    width: 45%;
-  }
-  .testimonial-image {
     width: 30%;
   }
+
+  .social-proof-testimonials .testimonial-two {
+    margin-top: 1.5rem;
+  }
+
+  .social-proof-testimonials .testimonial-three {
+    margin-top: 3rem;
+  }
+
+  .testimonial-image {
+    width: 25%;
+  }
   .testimonial-text {
-    width: 70%;
+    width: 50%;
+  }
+
+  .testimonial-description {
+    flex-direction: row;
+    width: 100%;
+  }
+
+  .testimonial-description p {
+    width: 78%;
   }
 }
 
