@@ -11,9 +11,9 @@
    Base styles: opinionated defaults
    ========================================================================== */
 
-* {
+/* * {
   outline: 2px dotted red;
-}
+} */
 
 html {
   color: #222;
@@ -111,6 +111,32 @@ body {
   background-color: hsl(0, 0%, 100%);
 }
 
+.bg-pattern-top-mobile,
+.bg-pattern-bottom-mobile {
+  background-image:
+    url("../img/bg-pattern-top-mobile.svg"),
+    url("../img/bg-pattern-bottom-mobile.svg");
+  background-repeat: no-repeat, no-repeat;
+  background-position:
+    top center,
+    bottom center;
+  background-size: 100%, 100%;
+}
+
+.wrapper {
+  max-width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-flow: column wrap;
+}
+
+.content-wrapper {
+  max-width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-flow: column wrap;
+}
+
 h1,
 h2,
 h3 {
@@ -203,7 +229,6 @@ figure {
 .social-proof-ratings .ratings-two,
 .social-proof-ratings .ratings-three {
   background-color: hsl(300, 24%, 96%);
-  /* color: hsl(0, 0%, 100%); */
   border-radius: 0.5rem;
   width: 90%;
   margin-top: 1rem;
@@ -418,11 +443,32 @@ figure {
 
 @media only screen and (min-width: 1200px) {
   /* General styles for desktop */
+
+  .bg-pattern-top-desktop,
+  .bg-pattern-bottom-desktop {
+    background-image:
+      url("../img/bg-pattern-top-desktop.svg"),
+      url("../img/bg-pattern-bottom-desktop.svg");
+    background-repeat: no-repeat, no-repeat;
+    background-position:
+      top left,
+      bottom center;
+    background-size: 40%, 60%;
+  }
+
+  .wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-flow: row wrap;
+  }
+
   .content-wrapper {
     max-width: 1100px;
     margin: 0 auto;
     display: flex;
     flex-flow: row wrap;
+    margin-top: 6rem;
   }
   /***Social Proof Section Styles***/
 
@@ -434,6 +480,20 @@ figure {
     width: 50%;
     margin-top: 1rem;
   }
+
+  /* .bg-pattern-top-desktop {
+    background-image: url("../img/bg-pattern-top-desktop.svg");
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: 40%;
+  }
+
+  .bg-pattern-bottom-desktop {
+    background-image: url("../img/bg-pattern-bottom-desktop.svg");
+    background-repeat: no-repeat;
+    background-position: bottom center;
+    background-size: 60%;
+  } */
 
   .social-proof-text {
     flex-flow: row wrap;
